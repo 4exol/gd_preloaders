@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://56ds60fxrrwx"]
+
+[ext_resource type="Script" uid="uid://cbqhbm5lv6b5e" path="res://addons/gd_preloaders/preloaders/scripts/loading_dots.gd" id="1"]
+
+[node name="LoadingDots" type="Control"]
+custom_minimum_size = Vector2(160, 64)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1")

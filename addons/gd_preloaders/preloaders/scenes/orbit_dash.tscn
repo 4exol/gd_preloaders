@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyjxaol5psqlg"]
+
+[ext_resource type="Script" uid="uid://bbspswd75l57p" path="res://addons/gd_preloaders/preloaders/scripts/orbit_dash.gd" id="1_ky57v"]
+
+[node name="OrbitDash" type="Control"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ky57v")

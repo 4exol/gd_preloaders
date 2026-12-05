@@ -1,0 +1,22 @@
+# Godot cache
+.godot/
+
+# Imported files
+.import/
+
+# Mono / C#
+.mono/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
