@@ -12,8 +12,9 @@ config_version=5
 
 config/name="GD Preloaders"
 config/version="1.0.0"
+run/main_scene="uid://cjsdfu5a432m2"
 config/features=PackedStringArray("4.4", "Mobile")
-config/icon="res://icon.svg"
+config/icon="uid://beehapsw1wrb5"
 
 [rendering]
 

@@ -1,5 +1,5 @@
-
 @tool
+@icon("res://addons/gd_preloaders/icons/dots.png")
 extends Preloader
 class_name LoadingDots
 

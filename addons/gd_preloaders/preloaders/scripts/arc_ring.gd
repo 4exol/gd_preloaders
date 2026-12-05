@@ -1,7 +1,7 @@
 @tool
+@icon("res://addons/gd_preloaders/icons/arc.png")
 extends Preloader
 class_name ArcRing
-
 
 @export_group("Ring")
 

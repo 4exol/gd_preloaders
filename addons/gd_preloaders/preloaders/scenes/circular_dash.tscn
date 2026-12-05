@@ -1,8 +1,12 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=2 format=3 uid="uid://b6ui7wbn15uqk"]
 
 [ext_resource type="Script" uid="uid://d1d0qkfq7l4ng" path="res://addons/gd_preloaders/preloaders/scripts/circular_dash.gd" id="1_script"]
 
-
 [node name="CircularDash" type="Control"]
 custom_minimum_size = Vector2(160, 160)
+layout_mode = 3
+anchor_right = 0.139
+anchor_bottom = 0.247
+offset_right = -160.128
+offset_bottom = -160.056
 script = ExtResource("1_script")

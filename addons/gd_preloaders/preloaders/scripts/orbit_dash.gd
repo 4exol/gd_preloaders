@@ -1,5 +1,5 @@
-
 @tool
+@icon("res://addons/gd_preloaders/icons/orbit.png")
 extends Preloader
 class_name OrbitDash
 
